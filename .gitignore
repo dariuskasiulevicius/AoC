@@ -1,2 +1,5 @@
 vendor/
 composer.lock
+
+# Puzzle Inputs are personal; AoC asks not to redistribute them
+src/*/Day*/Data.txt
