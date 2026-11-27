@@ -28,6 +28,10 @@ Solving puzzles is the owner's fun. By default:
 11. **No test framework.** No PHPUnit or similar; Test Cases and Accepted Answers are the test suite.
 12. **No new Composer dependencies** without asking.
 
+## GitHub account
+
+This repo belongs to the personal account `dariuskasiulevicius`. Commit as `Darius Kasiulevičius <1218606+dariuskasiulevicius@users.noreply.github.com>`. Never commit or push as the work account. If `.git/config` has no `user.email` or `core.sshCommand`, ask the owner to set them up before committing or pushing.
+
 ## Day workflow (shared Harness, 2025+)
 
 1. `./run make 2025 5` — creates `src/Year2025/Day05/` with `Solution.php`, empty `Fixture01.txt`, empty `Data.txt`.
