@@ -1,0 +1,5 @@
+X is between P and Q
+P is +4,-6 from U
+W is at 100,200
+W is between U and Q
+G is +0,-0 from H
