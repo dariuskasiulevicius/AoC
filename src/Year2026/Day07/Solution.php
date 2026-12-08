@@ -21,6 +21,7 @@ use AdventOfCode\Toolkit\Input;
 
 #[TestCase(Part::Silver, 'Fixture01.txt', '10185,13797')]
 #[TestCase(Part::Gold, 'Fixture02.txt', '102,197')]
+#[Answer(Part::Silver, '10353,11370')]
 #[Answer(Part::Gold, '12465,15292')]
 final class Solution extends AbstractSolution
 {
