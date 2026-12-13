@@ -64,15 +64,23 @@ final class Grid implements \IteratorAggregate, \Stringable
     }
 
     /**
-     * In-grid neighbours of a point.
+     * In-grid neighbours of a point, keyed by the direction they lie in from it: 'N', 'E', 'S', 'W'
+     * (clockwise from up), or all eight with $diagonal. Off-grid sides are left out.
+     * Direction::from($key) turns a key back into a Direction.
      *
-     * @return list<Point>
+     * @return array<value-of<Direction>, Point>
      */
     public function neighbours(Point $point, bool $diagonal = false): array
     {
-        $candidates = $diagonal ? $point->neighbours8() : $point->neighbours4();
+        $neighbours = [];
+        foreach ($diagonal ? Direction::cases() : Direction::cardinals() as $direction) {
+            $next = $point->move($direction);
+            if ($this->contains($next)) {
+                $neighbours[$direction->value] = $next;
+            }
+        }
 
-        return array_values(array_filter($candidates, $this->contains(...)));
+        return $neighbours;
     }
 
     /**
